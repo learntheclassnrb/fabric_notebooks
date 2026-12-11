@@ -1,24 +1,34 @@
-Weekly Status Update – Unstructured Data POC
+Weekly Status Update
 
-This Week's Accomplishments
+1. Structured Data Project – Accomplishments
 
-- Continued making improvements to the unstructured data POC, focusing on enhancing the notebook and overall solution.
-- Met with business stakeholders to gain a better understanding of the simulation reports and engineering drawings, including their structure, content, and business requirements.
-- Conducted an initial demo of the Genie Agent, showcasing its keyword-based and vector search capabilities.
-- Continued collaborating with engineering and project team members to review the current implementation, gather feedback, and identify further opportunities for improvement.
+- Met with Ashish and James for a structured data project touchpoint to discuss the initiative and align on ongoing activities.
+- Completed onboarding to the structured data project.
+- Obtained Dev and Prod access to Databricks, enabling access to the required environments.
+- Met with Pavan to understand the current EDW implementation, architecture, and existing data processes.
 
-Challenges / Blockers
+2. Unstructured Data POC – Progress
 
-- Access issues are still persisting, impacting the ability to fully access the required resources and environments and potentially slowing down development activities.
+- Continued working towards advancing the unstructured data POC.
+- Identified a blocker related to Databricks AI capabilities and permissions.
+- Currently, we do not have the required permissions to access all the AI capabilities needed to build a Super Agent that can orchestrate both keyword-based and vector search.
+- We are awaiting the setup of a dedicated Databricks development environment with the necessary AI capabilities and permissions before proceeding with this implementation.
 
-Next Week's Plan
+3. Challenges / Blockers
 
-- Continue improving the POC based on feedback from the business and technical teams.
-- Further refine and test the Genie Agent's keyword and vector search capabilities.
-- Continue working with business stakeholders to clarify requirements around simulation reports and engineering drawings.
-- Continue collaborating with team members to address outstanding technical items.
-- Follow up on the outstanding access issues to minimize their impact on development progress.
+- Databricks AI access and environment setup: The current environment does not provide the required permissions to leverage all the AI capabilities needed for the POC, particularly the creation of a Super Agent.
+- This is blocking further development and integration of keyword and vector search into a unified agent.
+- Progress on this component is dependent on the Databricks development environment being provisioned with the necessary access and capabilities.
+
+4. Next Week's Priorities
+
+- Continue onboarding and knowledge transfer activities for the structured data project.
+- Work with Pavan and the team to gain a deeper understanding of the existing EDW architecture and implementation.
+- Follow up on the Databricks development environment setup and required AI permissions.
+- Resume development of the Super Agent once the environment and access dependencies are resolved.
 
 Overall Status
 
-The POC continues to progress, with improvements to the solution and an initial demonstration of the Genie Agent's keyword and vector search capabilities. Engagement with business stakeholders is helping us better understand the underlying data and use cases. Resolving the outstanding access issues remains important to maintaining development momentum.
+Good progress was made on the structured data project, including onboarding and securing Dev and Prod Databricks access. Initial knowledge-transfer discussions around the existing EDW implementation are also underway.
+
+The unstructured data POC has encountered an environment and permissions blocker. Resolution of the Databricks AI access requirements is the key dependency for progressing with the unified Super Agent implementation.
